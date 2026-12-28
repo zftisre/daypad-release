@@ -1,0 +1,9 @@
+{
+	"id": "daypad",
+	"name": "Daypad",
+	"version": "0.1.1",
+	"minAppVersion": "1.6.6",
+	"description": "Minimalist local Markdown calendar and task workspace with multi-day bars, monthly logs, and Pegboard cards.",
+	"author": "zftisre",
+	"isDesktopOnly": false
+}
